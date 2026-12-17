@@ -28,6 +28,13 @@ settings the app talks to:
 ![Topping control panel status](docs/panel-status.png)
 ![Topping control panel buffer settings](docs/panel-buffer.png)
 
+## License
+
+Proprietary (HopeTech). No third-party code is bundled: the ASIO driver interface is implemented from
+Steinberg's published API contract (constants and vtable layout, no SDK code copied), there are no NuGet
+dependencies, and the self-contained build embeds the MIT-licensed .NET runtime. Assets and screenshots are
+original work.
+
 ## How it works
 
 - **Driver choice is automatic.** Installed ASIO drivers are tried in order: hardware drivers first, virtual
