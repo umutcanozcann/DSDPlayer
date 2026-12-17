@@ -20,6 +20,14 @@ sound: no volume, no conversion, no DoP, no filtering, no resampling — and no 
 - Media keys work too: play/pause, next, previous, stop.
 - Title, artist and album are read from the DSF ID3 tag (DIIN/ID3 in DFF). Without tags the file name is shown.
 
+## DAC control panel (reference)
+
+What the negotiated link looks like on a Topping E30 II — DSD256 at 11289600 Hz, and the ASIO buffer
+settings the app talks to:
+
+![Topping control panel status](docs/panel-status.png)
+![Topping control panel buffer settings](docs/panel-buffer.png)
+
 ## How it works
 
 - **Driver choice is automatic.** Installed ASIO drivers are tried in order: hardware drivers first, virtual
