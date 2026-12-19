@@ -1,0 +1,48 @@
+DSD Player — Proprietary License
+
+Copyright (c) 2026 Umut Can ÖZCAN (HopeTech). All rights reserved.
+
+This repository contains source code, documentation, images and other material
+(together, "the Software") that is the property of the copyright holder. The
+source code is published so that it can be read and reviewed. Publishing it does
+not place it in the public domain and does not grant an open-source license.
+
+1. Permitted use
+   You may:
+   a) read and review the source code;
+   b) download the official release builds published by the copyright holder
+      (GitHub Releases of this repository, or https://hopetech.tr) and install
+      and run them for your own personal or internal use;
+   c) fork or view this repository on GitHub only to the extent required by the
+      GitHub Terms of Service. Such a fork grants no further rights.
+
+2. Restrictions
+   Without the prior written permission of the copyright holder you may not:
+   a) copy, reproduce or reuse the Software or any part of it, including in other
+      projects, except as allowed in section 1;
+   b) modify, translate, adapt or create derivative works of the Software;
+   c) distribute, publish, sublicense, rent, lend, sell or otherwise make the
+      Software, its builds or derivative works available to third parties,
+      including as a hosted or network service;
+   d) remove or alter any copyright, license or attribution notice.
+
+3. Third-party components
+   Third-party components used by or shipped with the Software remain under
+   their own licenses (the self-contained build embeds the MIT-licensed .NET runtime). Nothing in this license restricts the rights
+   those licenses grant for those components.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+5. Limitation of liability
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Termination
+   Any use outside these terms ends your permission under section 1
+   automatically.
+
+Permission requests: info@hopetech.tr
