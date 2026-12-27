@@ -28,8 +28,13 @@ not place it in the public domain and does not grant an open-source license.
 
 3. Third-party components
    Third-party components used by or shipped with the Software remain under
-   their own licenses (the self-contained build embeds the MIT-licensed .NET runtime). Nothing in this license restricts the rights
-   those licenses grant for those components.
+   their own licenses; see THIRD-PARTY-NOTICES.md.
+   The official builds contain the Microsoft .NET runtime, which Microsoft
+   licenses under the .NET Library License
+   (https://dotnet.microsoft.com/dotnet_library_license.htm); by using the
+   Software you agree to those terms for that component.
+   Nothing in this license restricts the rights those
+   licenses grant for those components.
 
 4. No warranty
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR

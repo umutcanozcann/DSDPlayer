@@ -2,11 +2,13 @@
 
 DSD Player is proprietary software of HopeTech (see LICENSE). It includes or uses the third-party components below, which remain under their own licenses.
 
-## .NET runtime — MIT
+## Microsoft .NET 9 — .NET Library License and MIT
 
-- **What:** the Microsoft .NET runtime and libraries embedded in the self-contained Windows build.
+- **What:** the .NET runtime and Windows Forms, version 9.0.23, included in the self-contained Windows build.
+- **License:** Microsoft's [license information for .NET on Windows](https://github.com/dotnet/core/blob/main/license-information-windows.md) states that the .NET runtime included in a program published as a single file is licensed under the [.NET Library License](https://dotnet.microsoft.com/dotnet_library_license.htm), and that the other .NET files are licensed under the MIT License (text below).
+- **Terms for users:** Use of the parts of .NET that are under the .NET Library License is subject to that license.
 - **Source:** https://github.com/dotnet/runtime
-- **Further notices:** https://github.com/dotnet/runtime/blob/main/THIRD-PARTY-NOTICES.TXT
+- **Third-party notices of .NET:** `DOTNET-THIRD-PARTY-NOTICES.txt`
 
 ```
 The MIT License (MIT)
